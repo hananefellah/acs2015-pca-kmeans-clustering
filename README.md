@@ -29,15 +29,6 @@ The goal is to uncover meaningful patterns and group similar counties using:
 
 ---
 
-## 🚀 How to Run This Project
-
-1. Clone or download this repository.  
-2. Open the Jupyter notebook file `exploratory_analysis_and_clustering.ipynb`.  
-3. Install the required Python packages if you haven’t already:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
-
 
 📬 Contact
 Created by FELLAH HANANE
@@ -52,3 +43,13 @@ MIT License
 ---
 
 *This project is part of my data science portfolio showcasing unsupervised learning techniques on real-world data.*
+---
+
+## 🚀 How to Run This Project
+
+1. Clone or download this repository.  
+2. Open the Jupyter notebook file `exploratory_analysis_and_clustering.ipynb`.  
+3. Install the required Python packages if you haven’t already:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
